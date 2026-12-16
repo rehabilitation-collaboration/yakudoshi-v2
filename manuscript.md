@@ -2,6 +2,14 @@
 
 **Running title:** Yakudoshi and mortality in Japan
 
+**Mizuki Shirai, MHS**
+
+Specified Nonprofit Corporation Rehabilitation Collaboration, Suita, Osaka, Japan
+
+**Corresponding author:** Mizuki Shirai, rehabilitation.collaboration@gmail.com
+
+**ORCID:** 0009-0005-3615-0670
+
 ## Abstract
 
 **Background:** Yakudoshi (unlucky years) is a widely held Japanese superstition designating specific ages as periods of heightened vulnerability. Approximately 60% of the Japanese population recognizes yakudoshi, and 44% of those who have experienced a yakudoshi year report taking some form of protective action. Despite its cultural prominence, no epidemiological study has examined whether mortality rates actually increase at yakudoshi ages.
@@ -163,7 +171,7 @@ These considerations do not affect our conclusion. Even accounting for dilution,
 
 This study has several strengths. First, the dataset spans 78 years and encompasses the entire Japanese population, providing statistical power that far exceeds typical mortality studies. Second, the nonparametric local comparison method avoids model specification issues that can produce spurious findings in age-mortality analyses. Third, the comprehensive sensitivity analyses demonstrate robustness across analytical choices.
 
-Several limitations should be noted. First, this is an ecological study using aggregate data; we cannot identify individuals who hold yakudoshi beliefs. A study linking individual-level survey data on yakudoshi belief to subsequent mortality would provide stronger evidence, but such data do not currently exist. Second, the kazoedoshi-to-Western-age conversion introduces a ±1 year uncertainty. Our sensitivity analysis (offset −1 vs. −2) showed that this did not affect the conclusions. Third, we examined all-cause mortality only; it remains possible that yakudoshi beliefs affect specific causes of death (e.g., stress-related cardiovascular events) in ways that are masked when examining all causes combined. Fourth, the JMD data are based on registered residence, and any errors in population registration would affect exposure estimates. However, such errors are systematic rather than age-specific and would not create artifactual yakudoshi effects. Fifth, our nonparametric approach has limited ability to adjust for time-varying confounders; however, because our comparison is local (within ±3 ages in the same calendar year and sex), confounders would need to operate specifically at yakudoshi ages to bias results.
+Several limitations should be noted. First, this is an ecological study using aggregate data; we cannot identify individuals who hold yakudoshi beliefs. A study linking individual-level survey data on yakudoshi belief to subsequent mortality would provide stronger evidence, but such data do not currently exist. Second, the kazoedoshi-to-Western-age conversion introduces a ±1 year uncertainty. Our sensitivity analysis (offset −1 vs. −2) showed that this did not affect the conclusions. Third, we examined all-cause mortality only; it remains possible that yakudoshi beliefs affect specific causes of death (e.g., stress-related cardiovascular events) in ways that are masked when examining all causes combined. Fourth, the JMD data are based on registered residence, and any errors in population registration would affect exposure estimates. However, such errors are systematic rather than age-specific and would not create artifactual yakudoshi effects. Fifth, our nonparametric approach has limited ability to adjust for time-varying confounders; however, because our comparison is local (within ±3 ages in the same calendar year and sex), confounders would need to operate specifically at yakudoshi ages to bias results. Sixth, the 78 annual ratios are drawn from consecutive calendar years and may exhibit temporal autocorrelation, which could reduce the effective sample size and produce P-values that are too liberal. However, this does not alter the substantive conclusion: all point estimates are in the direction opposite to the yakudoshi prediction, and the permutation test—which is less sensitive to temporal dependence than parametric alternatives—yielded P-values consistent with the Wilcoxon test.
 
 ### Implications
 
@@ -218,7 +226,3 @@ This research received no external funding.
 ## Data Availability
 
 All data used in this study are publicly available from the Japanese Mortality Database (https://www.ipss.go.jp/p-toukei/JMD/index.asp). Analysis code is available at https://github.com/rehabilitation-collaboration/yakudoshi-v2.
-
-## ORCID
-
-Mizuki Shirai: 0009-0005-3615-0670
