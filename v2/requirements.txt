@@ -1,0 +1,7 @@
+# Package versions that ran the v2 analysis and built the notice of retraction (Python 3.14.3)
+numpy==2.4.3
+scipy==1.17.1
+matplotlib==3.10.8
+markdown==3.10.2
+weasyprint==68.1
+pytest==9.0.2
