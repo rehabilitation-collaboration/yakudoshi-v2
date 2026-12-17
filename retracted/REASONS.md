@@ -30,7 +30,7 @@ percentile). Under the audit's rule (other pairs and curve ages),
 curves, five yakudoshi values stayed between 0.992 and 1.008, and men's
 kazoedoshi 25 ran from 0.974 to 1.010 (`v2/results/table2.md`). Women's kazoedoshi 19 gave
 1.050 (95% interval 1.029 to 1.063; up to
-1.113 with other curves), but no reference pair lies at its ages; women's pairs at 20 to 23 gave 1.033 to 1.080. It therefore cannot show whether
+1.113 with other curves), but no women's reference pair under age 24 has three curve ages on each side, as it does. It therefore cannot show whether
 mortality differs at yakudoshi ages.
 
 ## 5. Errors not named in the notice
