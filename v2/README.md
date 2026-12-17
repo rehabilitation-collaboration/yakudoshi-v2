@@ -51,9 +51,10 @@ retraction with its two numbers taken from `results.json`; no number is typed in
   after it. Each yakudoshi year is the two Western ages K - 2 and K - 1 together (geometric mean of
   their death rates). These ages also hold people in their mae-yaku and ato-yaku years.
 - Expected rate: in each year, a quadratic curve in age is fitted by least squares to the log death rates
-  at the six nearest ages that hold no yakudoshi, mae-yaku or ato-yaku people (Western ages K - 3 to K of
-  every yakudoshi are left out). The window is 4.5 ages on each side of the pair's centre, widened to 6.5
-  when fewer than six ages are left (women's 33 and 37).
+  at the ages within 4.5 of the pair's centre that hold no yakudoshi, mae-yaku or ato-yaku people
+  (Western ages K - 3 to K of every yakudoshi are left out); these are three ages on each side. When
+  fewer than six are left, all such ages within 6.5 are used, and they lie mostly on one side (women's
+  33 and 37, and reference pairs near yakudoshi ages).
 - The yearly ratio is the observed over the expected geometric mean. The median of the 78 yearly ratios
   is given with a 95% interval from a circular moving-block bootstrap (blocks of 5 years, 4,000 draws,
   seed 1).
